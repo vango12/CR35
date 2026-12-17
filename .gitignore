@@ -1,0 +1,43 @@
+# Build and generated binaries
+build/
+**/build/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Python caches and local editor settings
+**/__pycache__/
+*.pyc
+.vscode/
+
+# Third-party sources and SDKs kept outside this repository
+/vendor/
+/xCoreSDK-CPP/
+
+# Robot/environment assets and experiment outputs
+/CR35_DSAC/CR35/
+/CR35_DSAC/runs/
+/CR35_DSAC/videos/
+/CR35_DSAC/cspace_results/
+/CR35_DSAC/*.urdf
+/ruckig_10hz_to_1khz_simulation.csv
+
+# Model weights, arrays, databases, media, logs, and temporary files
+*.pt
+*.pth
+*.onnx
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.mp4
+*.avi
+*.mkv
+*.log
+*.err
+*.tmp
+*.bak

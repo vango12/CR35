@@ -1,0 +1,8 @@
+{
+  "scope": "offline synthetic concurrency tests, no SDK or robot",
+  "test2_state": {"published_frames":65,"observed_latest_sequence":65,"injected_invalid":1,"repeated_cache_reads_detected":674,"state_stale_after_pause":true,"gap_ms_min_p50_p95_p99_max":[9.9861,10.0001,11.0005,71,71]},
+  "test3_trajectory": {"samples":100,"feedback_period_ticks":10,"command_snapshots":100,"control_gap_ms_min_p50_p95_p99_max":[0.978,1,1.0004,1.0219,1.0219],"max_step_rad":1.0695e-05,"max_delta_velocity":0.000229683,"max_delta_acceleration":0.005},
+  "test4_mailbox": {"reads":3084,"writes":3000,"coherent":true,"stale_seen_after_75ms_pause":true,"50ms_timeout_condition_detected":true,"age_ms_min_p50_p95_p99_max":[0.0019,0.2559,0.8344,55.8331,85.8328],"consumer_gap_ms_min_p50_p95_p99_max":[0,1,1.0067,1.1153,2.6067]},
+  "test5_faults": {"expired_action":"stop path; target_stale","stale_feedback":"fault","tracking_error":"fault_latched","explicit_stop":"stop path; stop_requested","control_deadline_overrun":"cycle_gap fault","SDK setFinished":"not exercised"},
+  "test6_stress": {"duration_s":3.08607,"producer_hz":972.11,"consumer_hz":999.329,"consumer_gap_ms_max":2.6067,"command_age_ms_max":85.8328}
+}

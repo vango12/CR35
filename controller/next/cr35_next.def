@@ -1,0 +1,16 @@
+LIBRARY cr35_next
+EXPORTS
+    next_create
+    next_destroy
+    next_preview
+    next_preview_v2
+    next_resolve
+    next_resolve_v2
+    next_brake
+    next_brake_from
+    next_tick
+    next_safe_open
+    next_safe_close
+    next_safe_publish
+    next_safe_read
+    next_safe_peek

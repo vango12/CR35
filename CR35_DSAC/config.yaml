@@ -1,0 +1,58 @@
+robot_model: CR35-35/2.2C
+dof: 6
+joint_limits_deg: [360.0, 360.0, 168.0, 360.0, 360.0, 360.0]
+joint_max_speed_deg_s: [163.0, 163.0, 135.0, 155.0, 199.0, 228.0]
+action_mode: joint_delta
+action_unit: normalized
+action_dimension: 6
+control_hz: 10
+sim_hz: 240
+max_episode_steps: 160
+action_scale_rad: [0.03, 0.03, 0.03, 0.03, 0.03, 0.03]
+simple_baseline: true
+baseline_progress_control: false
+human_velocity_observation: true
+observation_dimension: 95
+capsule_distance:
+  # In metres. The shoulder midpoint is projected down along world -Z.
+  torso_length_m: 0.485
+  torso_radius_m: 0.17
+  head_radius_m: 0.09
+  upper_arm_radius_m: 0.04
+  forearm_radius_m: 0.04
+  distance_scale_m: 2.5
+human_representation_train: seven_keypoints
+human_representation_deploy: seven_keypoints
+d_warn_m: 0.5
+d_safe_m: 0.2
+fixed_safe_penalty: 100.0
+position_tolerance_m: 0.003
+orientation_tolerance_deg: 2.0
+progress_reward_weight: 100.0
+orientation_reward_weight: 100.0
+orientation_progress_scale_m_per_rad: 0.10
+action_penalty_weight: 0.02
+smooth_penalty_weight: 0.05
+distance_penalty_weight: 20.0
+collision_penalty: 300.0
+goal_reward: 80.0
+human_urdf: D:/code/DSAC-v2/urdf/humanoid.urdf
+urdf: D:/code/CR35/CR35_DSAC/CR35/urdf/CR35.urdf
+mesh_root: D:/code/CR35/CR35_DSAC/CR35/meshes
+model_root: C:/Users/15853/Desktop/模块化/urdf模型
+load_scene_urdfs: true
+load_cr45_static: false
+link7_concave_collision: true
+link7_collision_backend: fcl
+baseline_motion_samples: 6
+baseline_residual_scale_rad: 0.0
+goal_holes: [1, 2]
+goal_approach_distance_m: 0.005
+human_animation_period_s: 3.5
+human_base_sway_m: 0.08
+# Repeatable profiles within the requested workcell region. Validate each
+# profile against both reference paths before collecting training data.
+baseline_human_profiles:
+  - {base_m: [0.60, 1.24, 1.36], yaw_deg: -90, phase_s: 0.0}
+  - {base_m: [1.15, 0.98, 1.37], yaw_deg: -125, phase_s: 1.0}
+  - {base_m: [1.12, 0.74, 1.39], yaw_deg: -165, phase_s: 2.2}
